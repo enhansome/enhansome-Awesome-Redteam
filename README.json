@@ -23,7 +23,7 @@
                     "open_issues": 586,
                     "owner": "gchq",
                     "repo": "CyberChef",
-                    "stars": 36590,
+                    "stars": 36610,
                     "topics": [
                       "compression",
                       "data-analysis",
@@ -52,7 +52,7 @@
                     "open_issues": 71,
                     "owner": "bee-san",
                     "repo": "Ciphey",
-                    "stars": 21801,
+                    "stars": 21800,
                     "topics": [
                       "artificial-intelligence",
                       "cipher",
@@ -160,7 +160,7 @@
                     "open_issues": 72,
                     "owner": "any86",
                     "repo": "any-rule",
-                    "stars": 8621,
+                    "stars": 8622,
                     "topics": [
                       "awsome",
                       "express",
@@ -220,7 +220,7 @@
                     "language": "Java",
                     "license": "MulanPSL-2.0",
                     "last_commit": "2026-11-27T07:55:45Z",
-                    "open_issues": 23,
+                    "open_issues": 26,
                     "owner": "chinabugotech",
                     "repo": "hutool",
                     "stars": 30224,
@@ -252,7 +252,7 @@
                     "open_issues": 413,
                     "owner": "guanzhi",
                     "repo": "GmSSL",
-                    "stars": 6188,
+                    "stars": 6189,
                     "topics": [
                       "crypto",
                       "encryption",
@@ -547,7 +547,7 @@
                     "open_issues": 19,
                     "owner": "Ignitetechnologies",
                     "repo": "Mindmap",
-                    "stars": 9607,
+                    "stars": 9608,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -568,7 +568,7 @@
                     "open_issues": 3,
                     "owner": "WADComs",
                     "repo": "WADComs.github.io",
-                    "stars": 1748,
+                    "stars": 1749,
                     "topics": [
                       "blueteam",
                       "cheatsheet",
@@ -635,7 +635,7 @@
                     "open_issues": 0,
                     "owner": "Purp1eW0lf",
                     "repo": "Blue-Team-Notes",
-                    "stars": 1787,
+                    "stars": 1788,
                     "topics": [
                       "blueteam",
                       "cybersecurity",
@@ -724,10 +724,10 @@
                     "language": "Swift",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-18T09:02:56Z",
-                    "open_issues": 1029,
+                    "open_issues": 1033,
                     "owner": "utmapp",
                     "repo": "UTM",
-                    "stars": 37104,
+                    "stars": 37116,
                     "topics": [
                       "apple",
                       "emulation",
@@ -754,11 +754,11 @@
                     "id": 5383731,
                     "language": "C",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-26T22:01:27Z",
+                    "last_commit": "2026-11-28T18:51:31Z",
                     "open_issues": 0,
                     "owner": "qemu",
                     "repo": "qemu",
-                    "stars": 14097,
+                    "stars": 14104,
                     "topics": [
                       "emulation",
                       "qemu",
@@ -797,11 +797,11 @@
                 "id": 140457254,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T03:02:09Z",
+                "last_commit": "2026-11-29T02:35:05Z",
                 "open_issues": 255,
                 "owner": "owasp-amass",
                 "repo": "amass",
-                "stars": 15569,
+                "stars": 15573,
                 "topics": [
                   "attack-surfaces",
                   "dns",
@@ -836,7 +836,7 @@
                 "open_issues": 17,
                 "owner": "shadow1ng",
                 "repo": "fscan",
-                "stars": 14837,
+                "stars": 14839,
                 "topics": [
                   "fscan",
                   "scanner",
@@ -864,7 +864,7 @@
                 "open_issues": 105,
                 "owner": "shmilylty",
                 "repo": "OneForAll",
-                "stars": 10170,
+                "stars": 10171,
                 "topics": [
                   "altname",
                   "bugbounty",
@@ -906,7 +906,7 @@
                 "open_issues": 19,
                 "owner": "TideSec",
                 "repo": "TscanPlus",
-                "stars": 4539,
+                "stars": 4541,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:33.277Z"
@@ -959,7 +959,7 @@
                 "open_issues": 163,
                 "owner": "0x727",
                 "repo": "ShuiZe_0x727",
-                "stars": 4022,
+                "stars": 4021,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:33.277Z"
@@ -1126,7 +1126,7 @@
                 "open_issues": 18,
                 "owner": "b0bac",
                 "repo": "ApolloScanner",
-                "stars": 743,
+                "stars": 742,
                 "topics": [
                   "python"
                 ]
@@ -1154,11 +1154,11 @@
                     "id": 398282332,
                     "language": "Rust",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T20:51:55Z",
+                    "last_commit": "2026-11-28T06:52:48Z",
                     "open_issues": 1,
                     "owner": "0x727",
                     "repo": "FingerprintHub",
-                    "stars": 1460,
+                    "stars": 1462,
                     "topics": [
                       "fingerprinting",
                       "nuclei-templates",
@@ -1233,7 +1233,7 @@
                     "open_issues": 23,
                     "owner": "zhzyker",
                     "repo": "dismap",
-                    "stars": 2161,
+                    "stars": 2162,
                     "topics": [
                       "cybersecurity",
                       "detection",
@@ -1339,7 +1339,7 @@
                     "open_issues": 4,
                     "owner": "EnableSecurity",
                     "repo": "wafw00f",
-                    "stars": 6608,
+                    "stars": 6610,
                     "topics": [
                       "fingerprint",
                       "waf",
@@ -1464,11 +1464,11 @@
                         "id": 127519518,
                         "language": "Go",
                         "license": "MIT",
-                        "last_commit": "2026-11-26T16:52:01Z",
-                        "open_issues": 1,
+                        "last_commit": "2026-11-28T18:00:56Z",
+                        "open_issues": 12,
                         "owner": "projectdiscovery",
                         "repo": "subfinder",
-                        "stars": 14892,
+                        "stars": 14895,
                         "topics": [
                           "bugbounty",
                           "hacking",
@@ -1531,7 +1531,7 @@
                         "open_issues": 26,
                         "owner": "OJ",
                         "repo": "gobuster",
-                        "stars": 14362,
+                        "stars": 14364,
                         "topics": [
                           "dns",
                           "go",
@@ -1558,7 +1558,7 @@
                         "open_issues": 117,
                         "owner": "xmendez",
                         "repo": "wfuzz",
-                        "stars": 6610,
+                        "stars": 6611,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T05:49:33.277Z"
@@ -1579,7 +1579,7 @@
                         "open_issues": 25,
                         "owner": "s0md3v",
                         "repo": "Arjun",
-                        "stars": 6457,
+                        "stars": 6458,
                         "topics": [
                           "api-fuzzer",
                           "api-fuzzing",
@@ -1766,7 +1766,7 @@
                         "open_issues": 44,
                         "owner": "vanhauser-thc",
                         "repo": "thc-hydra",
-                        "stars": 12596,
+                        "stars": 12602,
                         "topics": [
                           "brute-force",
                           "brute-force-attacks",
@@ -1825,7 +1825,7 @@
                         "open_issues": 46,
                         "owner": "galkan",
                         "repo": "crowbar",
-                        "stars": 1541,
+                        "stars": 1542,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T05:49:33.277Z"
@@ -1849,11 +1849,11 @@
                         "id": 47409672,
                         "language": "C",
                         "license": null,
-                        "last_commit": "2026-11-27T18:54:59Z",
-                        "open_issues": 17,
+                        "last_commit": "2026-11-28T07:57:12Z",
+                        "open_issues": 13,
                         "owner": "hashcat",
                         "repo": "hashcat",
-                        "stars": 27439,
+                        "stars": 27436,
                         "topics": [
                           "c",
                           "cracking",
@@ -1883,7 +1883,7 @@
                         "open_issues": 529,
                         "owner": "openwall",
                         "repo": "john",
-                        "stars": 13973,
+                        "stars": 13975,
                         "topics": [
                           "assembler",
                           "c",
@@ -1956,7 +1956,7 @@
                         "open_issues": 4,
                         "owner": "noraj",
                         "repo": "haiti",
-                        "stars": 1014,
+                        "stars": 1015,
                         "topics": [
                           "ctf",
                           "ctf-tools",
@@ -2005,7 +2005,7 @@
                         "open_issues": 75,
                         "owner": "ticarpi",
                         "repo": "jwt_tool",
-                        "stars": 6830,
+                        "stars": 6831,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T05:49:33.277Z"
@@ -2069,8 +2069,8 @@
                         "id": 276693223,
                         "language": "Rust",
                         "license": "MIT",
-                        "last_commit": "2026-11-22T02:26:33Z",
-                        "open_issues": 0,
+                        "last_commit": "2026-11-29T02:37:58Z",
+                        "open_issues": 3,
                         "owner": "hahwul",
                         "repo": "jwt-hack",
                         "stars": 1094,
@@ -2164,11 +2164,11 @@
                         "id": 3482588,
                         "language": "PHP",
                         "license": "MIT",
-                        "last_commit": "2026-11-27T11:10:34Z",
+                        "last_commit": "2026-11-28T17:09:21Z",
                         "open_issues": 13,
                         "owner": "danielmiessler",
                         "repo": "SecLists",
-                        "stars": 75000,
+                        "stars": 75022,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T05:49:33.277Z"
@@ -2186,10 +2186,10 @@
                         "language": "Ruby",
                         "license": "NOASSERTION",
                         "last_commit": "2026-11-27T18:00:03Z",
-                        "open_issues": 599,
+                        "open_issues": 602,
                         "owner": "rapid7",
                         "repo": "metasploit-framework",
-                        "stars": 39693,
+                        "stars": 39701,
                         "topics": [
                           "hacktoberfest"
                         ]
@@ -2423,7 +2423,7 @@
                         "open_issues": 117,
                         "owner": "xmendez",
                         "repo": "wfuzz",
-                        "stars": 6610,
+                        "stars": 6611,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T05:49:33.277Z"
@@ -2478,11 +2478,11 @@
                         "id": 3482588,
                         "language": "PHP",
                         "license": "MIT",
-                        "last_commit": "2026-11-27T11:10:34Z",
+                        "last_commit": "2026-11-28T17:09:21Z",
                         "open_issues": 13,
                         "owner": "danielmiessler",
                         "repo": "SecLists",
-                        "stars": 75000,
+                        "stars": 75022,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T05:49:33.277Z"
@@ -2749,7 +2749,7 @@
                     "open_issues": 0,
                     "owner": "ihebski",
                     "repo": "DefaultCreds-cheat-sheet",
-                    "stars": 6844,
+                    "stars": 6846,
                     "topics": [
                       "blueteam",
                       "blueteam-tools",
@@ -2796,10 +2796,10 @@
                     "language": "Python",
                     "license": "GPL-2.0",
                     "last_commit": "2026-11-24T22:15:00Z",
-                    "open_issues": 15,
+                    "open_issues": 16,
                     "owner": "laramies",
                     "repo": "theHarvester",
-                    "stars": 18443,
+                    "stars": 18475,
                     "topics": [
                       "blueteam",
                       "discovery",
@@ -2838,7 +2838,7 @@
                     "open_issues": 760,
                     "owner": "gophish",
                     "repo": "gophish",
-                    "stars": 14457,
+                    "stars": 14460,
                     "topics": [
                       "golang",
                       "gophish",
@@ -2905,7 +2905,7 @@
                     "open_issues": 5,
                     "owner": "digininja",
                     "repo": "DVWA",
-                    "stars": 14102,
+                    "stars": 14105,
                     "topics": [
                       "dvwa",
                       "hacking",
@@ -2931,10 +2931,10 @@
                     "language": "JavaScript",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-27T14:03:55Z",
-                    "open_issues": 44,
+                    "open_issues": 45,
                     "owner": "WebGoat",
                     "repo": "WebGoat",
-                    "stars": 9506,
+                    "stars": 9505,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -2976,7 +2976,7 @@
                     "open_issues": 25,
                     "owner": "c0ny1",
                     "repo": "upload-labs",
-                    "stars": 4198,
+                    "stars": 4199,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -3160,7 +3160,7 @@
                     "open_issues": 154,
                     "owner": "Orange-Cyberdefense",
                     "repo": "GOAD",
-                    "stars": 8673,
+                    "stars": 8678,
                     "topics": [
                       "active-directory",
                       "ansible",
@@ -3257,7 +3257,7 @@
                     "open_issues": 18,
                     "owner": "RhinoSecurityLabs",
                     "repo": "cloudgoat",
-                    "stars": 3802,
+                    "stars": 3804,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -3299,7 +3299,7 @@
                     "open_issues": 9,
                     "owner": "ine-labs",
                     "repo": "AWSGoat",
-                    "stars": 2064,
+                    "stars": 2065,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -3356,7 +3356,7 @@
                     "open_issues": 0,
                     "owner": "BishopFox",
                     "repo": "badPods",
-                    "stars": 718,
+                    "stars": 719,
                     "topics": [
                       "assessment",
                       "exploitation",
@@ -3431,11 +3431,11 @@
                     "id": 454015416,
                     "language": "HTML",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T15:22:17Z",
+                    "last_commit": "2026-11-28T15:46:56Z",
                     "open_issues": 21,
                     "owner": "trickest",
                     "repo": "cve",
-                    "stars": 8260,
+                    "stars": 8261,
                     "topics": [
                       "cve",
                       "cve-poc",
@@ -3470,11 +3470,11 @@
                     "id": 226668668,
                     "language": null,
                     "license": "CC0-1.0",
-                    "last_commit": "2026-11-28T01:55:09Z",
+                    "last_commit": "2026-11-29T01:51:19Z",
                     "open_issues": 17,
                     "owner": "nomi-sec",
                     "repo": "PoC-in-GitHub",
-                    "stars": 8240,
+                    "stars": 8239,
                     "topics": [
                       "cve",
                       "exploit",
@@ -3497,7 +3497,7 @@
                     "id": 198552685,
                     "language": "HTML",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T21:35:20Z",
+                    "last_commit": "2026-11-28T20:30:27Z",
                     "open_issues": 0,
                     "owner": "Mr-xn",
                     "repo": "Penetration_Testing_POC",
@@ -3582,7 +3582,7 @@
                     "id": 357437766,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T03:29:05Z",
+                    "last_commit": "2026-11-29T02:24:26Z",
                     "open_issues": 2,
                     "owner": "ycdxsb",
                     "repo": "PocOrExp_in_Github",
@@ -3678,11 +3678,11 @@
                     "id": 253044228,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T03:11:06Z",
-                    "open_issues": 186,
+                    "last_commit": "2026-11-29T02:06:46Z",
+                    "open_issues": 194,
                     "owner": "projectdiscovery",
                     "repo": "nuclei-templates",
-                    "stars": 13426,
+                    "stars": 13432,
                     "topics": [
                       "bugbounty",
                       "exploit-development",
@@ -3753,7 +3753,7 @@
                 "open_issues": 98,
                 "owner": "projectdiscovery",
                 "repo": "nuclei",
-                "stars": 33386,
+                "stars": 33418,
                 "topics": [
                   "attack-surface",
                   "cve-scanner",
@@ -3786,7 +3786,7 @@
                 "open_issues": 70,
                 "owner": "chaitin",
                 "repo": "xray",
-                "stars": 11799,
+                "stars": 11800,
                 "topics": [
                   "passive-vulnerability-scanner",
                   "poc",
@@ -3815,7 +3815,7 @@
                 "open_issues": 110,
                 "owner": "zan8in",
                 "repo": "afrog",
-                "stars": 4474,
+                "stars": 4476,
                 "topics": [
                   "afrog",
                   "bug-bounty",
@@ -4065,7 +4065,7 @@
                     "open_issues": 2,
                     "owner": "vulhub",
                     "repo": "java-chains",
-                    "stars": 2204,
+                    "stars": 2205,
                     "topics": [
                       "javasecurity"
                     ]
@@ -4256,10 +4256,10 @@
                     "language": "PHP",
                     "license": "Apache-2.0",
                     "last_commit": "2025-09-29T14:51:06Z",
-                    "open_issues": 28,
+                    "open_issues": 30,
                     "owner": "ambionics",
                     "repo": "phpggc",
-                    "stars": 3926,
+                    "stars": 3927,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -4294,7 +4294,7 @@
                     "open_issues": 164,
                     "owner": "qishibo",
                     "repo": "AnotherRedisDesktopManager",
-                    "stars": 34862,
+                    "stars": 34861,
                     "topics": [
                       "redis",
                       "redis-client",
@@ -4415,7 +4415,7 @@
                     "open_issues": 2,
                     "owner": "SafeGroceryStore",
                     "repo": "MDUT",
-                    "stars": 2299,
+                    "stars": 2300,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -4598,10 +4598,10 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2026-11-25T04:13:57Z",
-                "open_issues": 562,
+                "open_issues": 563,
                 "owner": "gitleaks",
                 "repo": "gitleaks",
-                "stars": 31395,
+                "stars": 31410,
                 "topics": [
                   "ai-powered",
                   "ci-cd",
@@ -4639,11 +4639,11 @@
                 "id": 77726177,
                 "language": "Go",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-25T01:18:00Z",
-                "open_issues": 635,
+                "last_commit": "2026-11-29T02:36:13Z",
+                "open_issues": 637,
                 "owner": "trufflesecurity",
                 "repo": "trufflehog",
-                "stars": 29753,
+                "stars": 29781,
                 "topics": [
                   "credentials",
                   "devsecops",
@@ -4677,7 +4677,7 @@
                 "open_issues": 10,
                 "owner": "arthaud",
                 "repo": "git-dumper",
-                "stars": 2712,
+                "stars": 2713,
                 "topics": [
                   "git",
                   "security",
@@ -5570,7 +5570,7 @@
                 "open_issues": 3,
                 "owner": "zhzyker",
                 "repo": "exphub",
-                "stars": 4298,
+                "stars": 4297,
                 "topics": [
                   "cve-2020-10199",
                   "cve-2020-10204",
@@ -5634,7 +5634,7 @@
                 "open_issues": 4,
                 "owner": "daybreak-kits",
                 "repo": "weblogicScanner",
-                "stars": 2077,
+                "stars": 2078,
                 "topics": [
                   "cve-2016-0638",
                   "cve-2016-3510",
@@ -5852,7 +5852,7 @@
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-27T10:22:51Z",
-                "open_issues": 124,
+                "open_issues": 125,
                 "owner": "yaklang",
                 "repo": "yakit",
                 "stars": 7918,
@@ -5897,7 +5897,7 @@
                     "open_issues": 327,
                     "owner": "immersive-translate",
                     "repo": "immersive-translate",
-                    "stars": 19900,
+                    "stars": 19906,
                     "topics": [
                       "chrome-extension",
                       "safari-extension",
@@ -5923,7 +5923,7 @@
                     "open_issues": 270,
                     "owner": "zero-peak",
                     "repo": "ZeroOmega",
-                    "stars": 8164,
+                    "stars": 8169,
                     "topics": [
                       "proxy",
                       "switchyomega",
@@ -5966,7 +5966,7 @@
                     "language": "JavaScript",
                     "license": "GPL-3.0",
                     "last_commit": "2026-11-10T05:04:26Z",
-                    "open_issues": 47,
+                    "open_issues": 48,
                     "owner": "Moustachauve",
                     "repo": "cookie-editor",
                     "stars": 1802,
@@ -6169,7 +6169,7 @@
                     "open_issues": 14,
                     "owner": "bit4woo",
                     "repo": "domain_hunter_pro",
-                    "stars": 2155,
+                    "stars": 2154,
                     "topics": [
                       "bit4woo",
                       "domain-collection",
@@ -6203,7 +6203,7 @@
                     "open_issues": 16,
                     "owner": "whwlsfb",
                     "repo": "BurpCrypto",
-                    "stars": 1652,
+                    "stars": 1653,
                     "topics": [
                       "burp-extensions",
                       "burp-plugin",
@@ -6370,7 +6370,7 @@
                     "open_issues": 4,
                     "owner": "knownsec",
                     "repo": "404StarLink",
-                    "stars": 11592,
+                    "stars": 11596,
                     "topics": [
                       "opensource",
                       "security",
@@ -6449,16 +6449,16 @@
                   "children": [],
                   "repo_info": {
                     "archived": false,
-                    "description": "🙃   A delightful community-driven (with 2,600+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
+                    "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
                     "homepage": "https://ohmyz.sh",
                     "id": 291137,
                     "language": "Shell",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T03:29:41Z",
-                    "open_issues": 114,
+                    "last_commit": "2026-11-28T22:03:57Z",
+                    "open_issues": 112,
                     "owner": "ohmyzsh",
                     "repo": "ohmyzsh",
-                    "stars": 190874,
+                    "stars": 190865,
                     "topics": [
                       "cli",
                       "cli-app",
@@ -6495,7 +6495,7 @@
                     "open_issues": 256,
                     "owner": "jlevy",
                     "repo": "the-art-of-command-line",
-                    "stars": 162849,
+                    "stars": 162850,
                     "topics": [
                       "bash",
                       "documentation",
@@ -6520,10 +6520,10 @@
                     "language": "TypeScript",
                     "license": "MIT",
                     "last_commit": "2026-11-27T04:03:33Z",
-                    "open_issues": 2733,
+                    "open_issues": 2734,
                     "owner": "Eugeny",
                     "repo": "tabby",
-                    "stars": 75618,
+                    "stars": 75628,
                     "topics": [
                       "serial",
                       "ssh-client",
@@ -6547,10 +6547,10 @@
                     "language": "Rust",
                     "license": "Unlicense",
                     "last_commit": "2026-11-24T14:57:01Z",
-                    "open_issues": 82,
+                    "open_issues": 84,
                     "owner": "BurntSushi",
                     "repo": "ripgrep",
-                    "stars": 70393,
+                    "stars": 70440,
                     "topics": [
                       "cli",
                       "command-line",
@@ -6578,11 +6578,11 @@
                     "id": 384219990,
                     "language": "Rust",
                     "license": "AGPL-3.0",
-                    "last_commit": "2026-11-27T23:44:25Z",
-                    "open_issues": 5604,
+                    "last_commit": "2026-11-28T21:40:33Z",
+                    "open_issues": 5606,
                     "owner": "warpdotdev",
                     "repo": "warp",
-                    "stars": 66164,
+                    "stars": 66168,
                     "topics": [
                       "bash",
                       "linux",
@@ -6609,10 +6609,10 @@
                     "language": "Rust",
                     "license": "MIT",
                     "last_commit": "2026-11-27T21:09:35Z",
-                    "open_issues": 1998,
+                    "open_issues": 2008,
                     "owner": "zellij-org",
                     "repo": "zellij",
-                    "stars": 36317,
+                    "stars": 36332,
                     "topics": [
                       "multiplexer",
                       "terminal",
@@ -6633,11 +6633,11 @@
                     "id": 294977469,
                     "language": "C++",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-28T03:21:13Z",
+                    "last_commit": "2026-11-28T09:39:57Z",
                     "open_issues": 3,
                     "owner": "chrisant996",
                     "repo": "clink",
-                    "stars": 5621,
+                    "stars": 5623,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -6701,11 +6701,11 @@
                         "id": 73561650,
                         "language": "Markdown",
                         "license": "MIT",
-                        "last_commit": "2026-11-18T11:58:41Z",
-                        "open_issues": 82,
+                        "last_commit": "2026-11-28T12:38:11Z",
+                        "open_issues": 81,
                         "owner": "jaywcjlove",
                         "repo": "linux-command",
-                        "stars": 37347,
+                        "stars": 37355,
                         "topics": [
                           "bash",
                           "chrome",
@@ -6859,7 +6859,7 @@
                 "open_issues": 14,
                 "owner": "sqlmapproject",
                 "repo": "sqlmap",
-                "stars": 39068,
+                "stars": 39074,
                 "topics": [
                   "api-security",
                   "appsec",
@@ -6905,7 +6905,7 @@
                     "open_issues": 2,
                     "owner": "devploit",
                     "repo": "nomore403",
-                    "stars": 1934,
+                    "stars": 1946,
                     "topics": [
                       "401",
                       "403",
@@ -6947,7 +6947,7 @@
                     "open_issues": 6,
                     "owner": "lobuhi",
                     "repo": "byp4xx",
-                    "stars": 1897,
+                    "stars": 1905,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -6968,7 +6968,7 @@
                     "open_issues": 11,
                     "owner": "Dheerajmadhukar",
                     "repo": "4-ZERO-3",
-                    "stars": 1682,
+                    "stars": 1689,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -7155,7 +7155,7 @@
                     "open_issues": 15,
                     "owner": "wux1an",
                     "repo": "wxapkg",
-                    "stars": 4434,
+                    "stars": 4436,
                     "topics": [
                       "decompile",
                       "decrypt",
@@ -7275,7 +7275,7 @@
                     "open_issues": 78,
                     "owner": "iBotPeaches",
                     "repo": "Apktool",
-                    "stars": 27397,
+                    "stars": 27409,
                     "topics": [
                       "9patch",
                       "android",
@@ -7380,7 +7380,7 @@
                 "open_issues": 41,
                 "owner": "swisskyrepo",
                 "repo": "PayloadsAllTheThings",
-                "stars": 83002,
+                "stars": 83033,
                 "topics": [
                   "bounty",
                   "bugbounty",
@@ -7494,11 +7494,11 @@
                 "id": 35866694,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T03:28:46Z",
-                "open_issues": 4482,
+                "last_commit": "2026-11-28T04:10:33Z",
+                "open_issues": 4487,
                 "owner": "RocketChat",
                 "repo": "Rocket.Chat",
-                "stars": 46517,
+                "stars": 46501,
                 "topics": [
                   "chat",
                   "collaboration",
@@ -7527,11 +7527,11 @@
                 "id": 37448451,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T03:08:34Z",
-                "open_issues": 1173,
+                "last_commit": "2026-11-28T13:09:54Z",
+                "open_issues": 1174,
                 "owner": "mattermost",
                 "repo": "mattermost",
-                "stars": 39724,
+                "stars": 39736,
                 "topics": [
                   "collaboration",
                   "golang",
@@ -7560,7 +7560,7 @@
                 "open_issues": 154,
                 "owner": "cloudreve",
                 "repo": "cloudreve",
-                "stars": 29023,
+                "stars": 29022,
                 "topics": [
                   "cloud",
                   "cloud-storage",
@@ -7589,7 +7589,7 @@
                 "open_issues": 360,
                 "owner": "hackmdio",
                 "repo": "codimd",
-                "stars": 10166,
+                "stars": 10165,
                 "topics": [
                   "codimd",
                   "collaboration",
@@ -7613,11 +7613,11 @@
                 "id": 177987738,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T21:08:34Z",
-                "open_issues": 277,
+                "last_commit": "2026-11-28T18:44:46Z",
+                "open_issues": 278,
                 "owner": "hedgedoc",
                 "repo": "hedgedoc",
-                "stars": 7532,
+                "stars": 7533,
                 "topics": [
                   "codimd",
                   "collaboration",
@@ -7676,7 +7676,7 @@
                 "open_issues": 1,
                 "owner": "ffffffff0x",
                 "repo": "f8x",
-                "stars": 2178,
+                "stars": 2177,
                 "topics": [
                   "bash",
                   "bash-script",
@@ -7777,7 +7777,7 @@
                 "open_issues": 33,
                 "owner": "ShawnDEvans",
                 "repo": "smbmap",
-                "stars": 2103,
+                "stars": 2104,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:33.277Z"
@@ -7880,10 +7880,10 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-26T19:23:39Z",
-                    "open_issues": 323,
+                    "open_issues": 324,
                     "owner": "fortra",
                     "repo": "impacket",
-                    "stars": 16329,
+                    "stars": 16331,
                     "topics": [
                       "dcerpc",
                       "dcom",
@@ -7915,7 +7915,7 @@
                     "open_issues": 19,
                     "owner": "AlessandroZ",
                     "repo": "LaZagne",
-                    "stars": 11104,
+                    "stars": 11107,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -7999,7 +7999,7 @@
                     "open_issues": 26,
                     "owner": "login-securite",
                     "repo": "DonPAPI",
-                    "stars": 1441,
+                    "stars": 1442,
                     "topics": [
                       "dpapi",
                       "password"
@@ -8122,7 +8122,7 @@
                     "open_issues": 14,
                     "owner": "moonD4rk",
                     "repo": "HackBrowserData",
-                    "stars": 14756,
+                    "stars": 14754,
                     "topics": [
                       "browser",
                       "chrome",
@@ -8453,10 +8453,10 @@
                     "language": "Ruby",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-27T18:00:03Z",
-                    "open_issues": 599,
+                    "open_issues": 602,
                     "owner": "rapid7",
                     "repo": "metasploit-framework",
-                    "stars": 39693,
+                    "stars": 39701,
                     "topics": [
                       "hacktoberfest"
                     ]
@@ -8476,10 +8476,10 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-26T19:23:39Z",
-                    "open_issues": 323,
+                    "open_issues": 324,
                     "owner": "fortra",
                     "repo": "impacket",
-                    "stars": 16329,
+                    "stars": 16331,
                     "topics": [
                       "dcerpc",
                       "dcom",
@@ -8511,7 +8511,7 @@
                     "open_issues": 102,
                     "owner": "PowerShellMafia",
                     "repo": "PowerSploit",
-                    "stars": 13074,
+                    "stars": 13075,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -8532,7 +8532,7 @@
                     "open_issues": 22,
                     "owner": "samratashok",
                     "repo": "nishang",
-                    "stars": 10229,
+                    "stars": 10230,
                     "topics": [
                       "activedirectory",
                       "hacking",
@@ -8587,11 +8587,11 @@
                     "id": 689013903,
                     "language": "Python",
                     "license": "BSD-2-Clause",
-                    "last_commit": "2026-11-25T21:12:44Z",
-                    "open_issues": 169,
+                    "last_commit": "2026-11-28T17:01:12Z",
+                    "open_issues": 166,
                     "owner": "Pennyw0rth",
                     "repo": "NetExec",
-                    "stars": 6061,
+                    "stars": 6064,
                     "topics": [
                       "active-directory",
                       "hacking",
@@ -8729,7 +8729,7 @@
                     "id": 730472744,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T16:40:05Z",
+                    "last_commit": "2026-11-28T15:30:57Z",
                     "open_issues": 0,
                     "owner": "ghost-ng",
                     "repo": "slinger",
@@ -8764,7 +8764,7 @@
                         "open_issues": 0,
                         "owner": "zer0yu",
                         "repo": "Awesome-CobaltStrike",
-                        "stars": 4470,
+                        "stars": 4471,
                         "topics": [
                           "cobalt-strike",
                           "redteam",
@@ -8837,7 +8837,7 @@
                         "open_issues": 5,
                         "owner": "lintstar",
                         "repo": "LSTAR",
-                        "stars": 1274,
+                        "stars": 1273,
                         "topics": [
                           "aggressor-scripts",
                           "attack",
@@ -8914,7 +8914,7 @@
                     "open_issues": 39,
                     "owner": "GTFOBins",
                     "repo": "GTFOBins.github.io",
-                    "stars": 13919,
+                    "stars": 13920,
                     "topics": [
                       "binaries",
                       "bind-shell",
@@ -8982,7 +8982,7 @@
                     "open_issues": 0,
                     "owner": "tennc",
                     "repo": "webshell",
-                    "stars": 10810,
+                    "stars": 10811,
                     "topics": [
                       "asp",
                       "aspx",
@@ -9013,7 +9013,7 @@
                     "open_issues": 12,
                     "owner": "pen4uin",
                     "repo": "java-memshell-generator",
-                    "stars": 2235,
+                    "stars": 2236,
                     "topics": [
                       "java",
                       "memshell",
@@ -9040,7 +9040,7 @@
                     "open_issues": 3,
                     "owner": "MemShellParty",
                     "repo": "MemShellParty",
-                    "stars": 1635,
+                    "stars": 1636,
                     "topics": [
                       "asm",
                       "bytebuddy",
@@ -9209,7 +9209,7 @@
                     "open_issues": 47,
                     "owner": "BeichenDream",
                     "repo": "Godzilla",
-                    "stars": 4483,
+                    "stars": 4484,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -9287,7 +9287,7 @@
                     "open_issues": 5,
                     "owner": "cseroad",
                     "repo": "Webshell_Generate",
-                    "stars": 1325,
+                    "stars": 1326,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -9380,7 +9380,7 @@
                     "open_issues": 2,
                     "owner": "peass-ng",
                     "repo": "PEASS-ng",
-                    "stars": 20904,
+                    "stars": 20907,
                     "topics": [
                       "bash",
                       "batch",
@@ -9421,7 +9421,7 @@
                     "open_issues": 2,
                     "owner": "peass-ng",
                     "repo": "PEASS-ng",
-                    "stars": 20904,
+                    "stars": 20907,
                     "topics": [
                       "bash",
                       "batch",
@@ -9462,7 +9462,7 @@
                     "open_issues": 27,
                     "owner": "rebootuser",
                     "repo": "LinEnum",
-                    "stars": 8106,
+                    "stars": 8109,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -9483,7 +9483,7 @@
                     "open_issues": 3,
                     "owner": "DominicBreuker",
                     "repo": "pspy",
-                    "stars": 6265,
+                    "stars": 6264,
                     "topics": [
                       "ctf",
                       "enumeration",
@@ -9539,7 +9539,7 @@
                     "open_issues": 2,
                     "owner": "peass-ng",
                     "repo": "PEASS-ng",
-                    "stars": 20904,
+                    "stars": 20907,
                     "topics": [
                       "bash",
                       "batch",
@@ -9580,7 +9580,7 @@
                     "open_issues": 102,
                     "owner": "PowerShellMafia",
                     "repo": "PowerSploit",
-                    "stars": 13074,
+                    "stars": 13075,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -9601,7 +9601,7 @@
                     "open_issues": 3,
                     "owner": "S3cur3Th1sSh1t",
                     "repo": "WinPwn",
-                    "stars": 3711,
+                    "stars": 3712,
                     "topics": [
                       "adsecurity",
                       "automation",
@@ -9724,7 +9724,7 @@
                     "open_issues": 2,
                     "owner": "peass-ng",
                     "repo": "PEASS-ng",
-                    "stars": 20904,
+                    "stars": 20907,
                     "topics": [
                       "bash",
                       "batch",
@@ -9765,7 +9765,7 @@
                     "open_issues": 10,
                     "owner": "SecWiki",
                     "repo": "windows-kernel-exploits",
-                    "stars": 8778,
+                    "stars": 8779,
                     "topics": [
                       "collections",
                       "exploit",
@@ -10000,7 +10000,7 @@
                     "open_issues": 2,
                     "owner": "giuliano108",
                     "repo": "SeBackupPrivilege",
-                    "stars": 483,
+                    "stars": 484,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -10028,7 +10028,7 @@
                     "open_issues": 2,
                     "owner": "peass-ng",
                     "repo": "PEASS-ng",
-                    "stars": 20904,
+                    "stars": 20907,
                     "topics": [
                       "bash",
                       "batch",
@@ -10102,7 +10102,7 @@
                     "open_issues": 26,
                     "owner": "The-Z-Labs",
                     "repo": "linux-exploit-suggester",
-                    "stars": 6678,
+                    "stars": 6679,
                     "topics": [
                       "applicable-exploits",
                       "exploits",
@@ -10247,7 +10247,7 @@
                     "open_issues": 2,
                     "owner": "TideSec",
                     "repo": "BypassAntiVirus",
-                    "stars": 5152,
+                    "stars": 5151,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -10466,10 +10466,10 @@
                     "language": "Go",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-10T09:44:59Z",
-                    "open_issues": 56,
+                    "open_issues": 55,
                     "owner": "fatedier",
                     "repo": "frp",
-                    "stars": 110838,
+                    "stars": 110849,
                     "topics": [
                       "expose",
                       "firewall",
@@ -10501,7 +10501,7 @@
                     "open_issues": 525,
                     "owner": "ehang-io",
                     "repo": "nps",
-                    "stars": 34256,
+                    "stars": 34253,
                     "topics": [
                       "dns",
                       "firewall",
@@ -10607,7 +10607,7 @@
                     "open_issues": 19,
                     "owner": "nicocha30",
                     "repo": "ligolo-ng",
-                    "stars": 5216,
+                    "stars": 5217,
                     "topics": [
                       "golang",
                       "offensive-security",
@@ -10725,7 +10725,7 @@
                     "open_issues": 3,
                     "owner": "zema1",
                     "repo": "suo5",
-                    "stars": 2856,
+                    "stars": 2857,
                     "topics": [
                       "http-proxy",
                       "http-socks5",
@@ -10803,7 +10803,7 @@
                     "open_issues": 8,
                     "owner": "yarrick",
                     "repo": "iodine",
-                    "stars": 8045,
+                    "stars": 8044,
                     "topics": [
                       "bsd",
                       "darwin",
@@ -11010,7 +11010,7 @@
                     "open_issues": 93,
                     "owner": "SpecterOps",
                     "repo": "BloodHound-Legacy",
-                    "stars": 10640,
+                    "stars": 10641,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -11028,10 +11028,10 @@
                     "language": "Go",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T22:58:12Z",
-                    "open_issues": 110,
+                    "open_issues": 109,
                     "owner": "SpecterOps",
                     "repo": "BloodHound",
-                    "stars": 3617,
+                    "stars": 3618,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -11270,7 +11270,7 @@
                     "open_issues": 0,
                     "owner": "dirkjanm",
                     "repo": "adidnsdump",
-                    "stars": 1219,
+                    "stars": 1220,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -11404,10 +11404,10 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-26T19:23:39Z",
-                    "open_issues": 323,
+                    "open_issues": 324,
                     "owner": "fortra",
                     "repo": "impacket",
-                    "stars": 16329,
+                    "stars": 16331,
                     "topics": [
                       "dcerpc",
                       "dcom",
@@ -11439,7 +11439,7 @@
                     "open_issues": 10,
                     "owner": "SecWiki",
                     "repo": "windows-kernel-exploits",
-                    "stars": 8778,
+                    "stars": 8779,
                     "topics": [
                       "collections",
                       "exploit",
@@ -11544,7 +11544,7 @@
                     "open_issues": 9,
                     "owner": "bvcyber",
                     "repo": "CVE-2020-1472",
-                    "stars": 1843,
+                    "stars": 1844,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -11796,7 +11796,7 @@
                     "open_issues": 38,
                     "owner": "cube0x0",
                     "repo": "CVE-2021-1675",
-                    "stars": 2011,
+                    "stars": 2012,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -11877,10 +11877,10 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-26T19:23:39Z",
-                    "open_issues": 323,
+                    "open_issues": 324,
                     "owner": "fortra",
                     "repo": "impacket",
-                    "stars": 16329,
+                    "stars": 16331,
                     "topics": [
                       "dcerpc",
                       "dcom",
@@ -11912,7 +11912,7 @@
                     "open_issues": 32,
                     "owner": "lgandx",
                     "repo": "Responder",
-                    "stars": 6692,
+                    "stars": 6693,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -11933,7 +11933,7 @@
                     "open_issues": 11,
                     "owner": "p0dalirius",
                     "repo": "Coercer",
-                    "stars": 2358,
+                    "stars": 2359,
                     "topics": [
                       "authentication",
                       "automatic",
@@ -11984,7 +11984,7 @@
                     "open_issues": 19,
                     "owner": "dirkjanm",
                     "repo": "krbrelayx",
-                    "stars": 1699,
+                    "stars": 1700,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -12177,10 +12177,10 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-26T19:23:39Z",
-                    "open_issues": 323,
+                    "open_issues": 324,
                     "owner": "fortra",
                     "repo": "impacket",
-                    "stars": 16329,
+                    "stars": 16331,
                     "topics": [
                       "dcerpc",
                       "dcom",
@@ -12209,10 +12209,10 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-26T19:23:39Z",
-                    "open_issues": 323,
+                    "open_issues": 324,
                     "owner": "fortra",
                     "repo": "impacket",
-                    "stars": 16329,
+                    "stars": 16331,
                     "topics": [
                       "dcerpc",
                       "dcom",
@@ -12244,7 +12244,7 @@
                     "open_issues": 102,
                     "owner": "PowerShellMafia",
                     "repo": "PowerSploit",
-                    "stars": 13074,
+                    "stars": 13075,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -12314,7 +12314,7 @@
                     "open_issues": 0,
                     "owner": "AlmondOffSec",
                     "repo": "PassTheCert",
-                    "stars": 798,
+                    "stars": 799,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -12340,7 +12340,7 @@
                         "open_issues": 42,
                         "owner": "ly4k",
                         "repo": "Certipy",
-                        "stars": 3744,
+                        "stars": 3746,
                         "topics": [
                           "adcs",
                           "pki"
@@ -12385,7 +12385,7 @@
                         "open_issues": 6,
                         "owner": "dirkjanm",
                         "repo": "PKINITtools",
-                        "stars": 944,
+                        "stars": 945,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T05:49:33.277Z"
@@ -12457,7 +12457,7 @@
                     "open_issues": 4,
                     "owner": "ShutdownRepo",
                     "repo": "pywhisker",
-                    "stars": 957,
+                    "stars": 959,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -12888,7 +12888,7 @@
                 "open_issues": 40,
                 "owner": "paralax",
                 "repo": "awesome-honeypots",
-                "stars": 10697,
+                "stars": 10698,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -12915,7 +12915,7 @@
                 "open_issues": 70,
                 "owner": "hacklcx",
                 "repo": "HFish",
-                "stars": 4561,
+                "stars": 4560,
                 "topics": [
                   "honeypot",
                   "hunting"
@@ -13024,7 +13024,7 @@
                     "open_issues": 14,
                     "owner": "upx",
                     "repo": "upx",
-                    "stars": 18037,
+                    "stars": 18040,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -13045,7 +13045,7 @@
                     "open_issues": 59,
                     "owner": "mrexodia",
                     "repo": "ida-pro-mcp",
-                    "stars": 13606,
+                    "stars": 13615,
                     "topics": [
                       "ai",
                       "aiagent",
@@ -13072,11 +13072,11 @@
                     "id": 40328394,
                     "language": "Python",
                     "license": "BSD-2-Clause",
-                    "last_commit": "2026-11-28T00:32:32Z",
-                    "open_issues": 827,
+                    "last_commit": "2026-11-29T01:28:04Z",
+                    "open_issues": 826,
                     "owner": "angr",
                     "repo": "angr",
-                    "stars": 9426,
+                    "stars": 9436,
                     "topics": [
                       "analysis",
                       "angr",
@@ -13104,11 +13104,11 @@
                     "id": 20387062,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T14:52:54Z",
+                    "last_commit": "2026-11-28T16:31:57Z",
                     "open_issues": 27,
                     "owner": "horsicq",
                     "repo": "Detect-It-Easy",
-                    "stars": 12028,
+                    "stars": 12031,
                     "topics": [
                       "binary-analysis",
                       "debugger",
@@ -13199,10 +13199,10 @@
                     "language": "Java",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-25T22:02:06Z",
-                    "open_issues": 473,
+                    "open_issues": 474,
                     "owner": "skylot",
                     "repo": "jadx",
-                    "stars": 52069,
+                    "stars": 52085,
                     "topics": [
                       "android",
                       "decompiler",
@@ -13249,7 +13249,7 @@
                     "open_issues": 62,
                     "owner": "charles2gan",
                     "repo": "GDA-android-reversing-Tool",
-                    "stars": 4883,
+                    "stars": 4884,
                     "topics": [
                       "decompiler",
                       "malware-analysis",
@@ -13316,10 +13316,10 @@
                     "language": "C",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-26T20:25:25Z",
-                    "open_issues": 2965,
+                    "open_issues": 2966,
                     "owner": "Genymobile",
                     "repo": "scrcpy",
-                    "stars": 155961,
+                    "stars": 156032,
                     "topics": [
                       "android",
                       "c",
@@ -13350,7 +13350,7 @@
                     "open_issues": 0,
                     "owner": "WuFengXue",
                     "repo": "android-reverse",
-                    "stars": 2043,
+                    "stars": 2044,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -13378,7 +13378,7 @@
                     "open_issues": 119,
                     "owner": "pyinstaller",
                     "repo": "pyinstaller",
-                    "stars": 13167,
+                    "stars": 13168,
                     "topics": [
                       "bundle",
                       "package",
@@ -13408,7 +13408,7 @@
                     "open_issues": 21,
                     "owner": "extremecoders-re",
                     "repo": "pyinstxtractor",
-                    "stars": 4539,
+                    "stars": 4540,
                     "topics": [
                       "decompile",
                       "pyc",
@@ -13636,7 +13636,7 @@
                     "open_issues": 9,
                     "owner": "0xsdeo",
                     "repo": "AntiDebug_Breaker",
-                    "stars": 2270,
+                    "stars": 2271,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:49:33.277Z"
@@ -13790,7 +13790,7 @@
                     "language": "Go",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-19T07:32:59Z",
-                    "open_issues": 48,
+                    "open_issues": 49,
                     "owner": "aliyun",
                     "repo": "aliyun-cli",
                     "stars": 1146,
@@ -14185,7 +14185,7 @@
                     "open_issues": 156,
                     "owner": "wagoodman",
                     "repo": "dive",
-                    "stars": 54773,
+                    "stars": 54774,
                     "topics": [
                       "cli",
                       "docker",
@@ -14382,11 +14382,11 @@
                     "id": 11225014,
                     "language": "Go",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-24T21:26:41Z",
-                    "open_issues": 563,
+                    "last_commit": "2026-11-28T15:01:50Z",
+                    "open_issues": 566,
                     "owner": "etcd-io",
                     "repo": "etcd",
-                    "stars": 52661,
+                    "stars": 52670,
                     "topics": [
                       "cncf",
                       "consensus",
@@ -14414,11 +14414,11 @@
                     "id": 167596393,
                     "language": "Go",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T23:03:14Z",
-                    "open_issues": 128,
+                    "last_commit": "2026-11-28T16:14:43Z",
+                    "open_issues": 124,
                     "owner": "derailed",
                     "repo": "k9s",
-                    "stars": 35093,
+                    "stars": 35104,
                     "topics": [
                       "go",
                       "golang",
@@ -14445,10 +14445,10 @@
                     "language": "Go",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-25T23:00:48Z",
-                    "open_issues": 659,
+                    "open_issues": 675,
                     "owner": "kubernetes",
                     "repo": "minikube",
-                    "stars": 32278,
+                    "stars": 32280,
                     "topics": [
                       "cluster",
                       "cncf",
@@ -14473,7 +14473,7 @@
                     "language": "Go",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-25T18:41:02Z",
-                    "open_issues": 259,
+                    "open_issues": 261,
                     "owner": "kubernetes-sigs",
                     "repo": "kind",
                     "stars": 15653,
@@ -14580,7 +14580,7 @@
                     "open_issues": 37,
                     "owner": "kubernetes",
                     "repo": "kubeadm",
-                    "stars": 4002,
+                    "stars": 4001,
                     "topics": [
                       "best-practice",
                       "building-block",
@@ -14608,7 +14608,7 @@
                     "open_issues": 14,
                     "owner": "kubernetes-sigs",
                     "repo": "cri-tools",
-                    "stars": 2032,
+                    "stars": 2033,
                     "topics": [
                       "containers",
                       "k8s-sig-node",
@@ -14726,10 +14726,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T04:03:33Z",
-                "open_issues": 2733,
+                "open_issues": 2734,
                 "owner": "Eugeny",
                 "repo": "tabby",
-                "stars": 75618,
+                "stars": 75628,
                 "topics": [
                   "serial",
                   "ssh-client",
@@ -14752,11 +14752,11 @@
                 "id": 384219990,
                 "language": "Rust",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T23:44:25Z",
-                "open_issues": 5604,
+                "last_commit": "2026-11-28T21:40:33Z",
+                "open_issues": 5606,
                 "owner": "warpdotdev",
                 "repo": "warp",
-                "stars": 66164,
+                "stars": 66168,
                 "topics": [
                   "bash",
                   "linux",
@@ -14782,11 +14782,11 @@
                 "id": 294977469,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T03:21:13Z",
+                "last_commit": "2026-11-28T09:39:57Z",
                 "open_issues": 3,
                 "owner": "chrisant996",
                 "repo": "clink",
-                "stars": 5621,
+                "stars": 5623,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:33.277Z"
@@ -14798,16 +14798,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "🙃   A delightful community-driven (with 2,600+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
+                "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
                 "homepage": "https://ohmyz.sh",
                 "id": 291137,
                 "language": "Shell",
                 "license": "MIT",
-                "last_commit": "2026-11-28T03:29:41Z",
-                "open_issues": 114,
+                "last_commit": "2026-11-28T22:03:57Z",
+                "open_issues": 112,
                 "owner": "ohmyzsh",
                 "repo": "ohmyzsh",
-                "stars": 190874,
+                "stars": 190865,
                 "topics": [
                   "cli",
                   "cli-app",
@@ -14840,11 +14840,11 @@
                 "id": 384219990,
                 "language": "Rust",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T23:44:25Z",
-                "open_issues": 5604,
+                "last_commit": "2026-11-28T21:40:33Z",
+                "open_issues": 5606,
                 "owner": "warpdotdev",
                 "repo": "warp",
-                "stars": 66164,
+                "stars": 66168,
                 "topics": [
                   "bash",
                   "linux",
@@ -14868,7 +14868,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:31:07.074Z",
+    "last_updated": "2026-11-29T02:37:58.364Z",
     "original_repository_info": {
       "archived": false,
       "description": "一个攻防知识库。A knowledge base for red teaming and offensive security.",
@@ -14880,7 +14880,7 @@
       "open_issues": 4,
       "owner": "Threekiii",
       "repo": "Awesome-Redteam",
-      "stars": 4414,
+      "stars": 4415,
       "topics": [
         "command-and-control",
         "execution",
